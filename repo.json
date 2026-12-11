@@ -1,0 +1,9 @@
+
+{
+  "name": "Tural's CloudStream",
+  "description": "Personal movie and TV series extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/turalw/screpotural/main/plugins.json"
+  ]
+}
